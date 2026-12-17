@@ -1,0 +1,5 @@
+[preload  storage="./data/bgimage/5.PNG"  ]
+[preload  storage="./data/bgimage/3.PNG"  ]
+[preload  storage="./data/bgimage/4.PNG"  ]
+[preload  storage="./data/bgimage/7.PNG"  ]
+[return]
